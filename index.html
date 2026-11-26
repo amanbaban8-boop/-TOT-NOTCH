@@ -1,0 +1,8 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TRADE CATALOG</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="top"><div class="wrap"><div class="bar"><a class="logo" href="index.html"><i>TC</i>TRADE CATALOG</a><button class="btn ghost" id="pg" hidden>Листы каталога</button><a class="btn ghost sm" href="admin.html">Админ</a></div><input id="q" type="search" placeholder="Поиск: название, артикул, описание…" autocomplete="off"></div></header>
+<main class="wrap"><div class="stat" id="stat"></div><nav class="chips" id="cats"></nav>
+<section id="popS" hidden><h2>Популярные товары</h2><div class="row" id="pop"></div></section>
+<section><div class="h"><h2>Все товары</h2><select id="sort"><option value="name">По названию</option><option value="asc">Сначала дешёвые</option><option value="desc">Сначала дорогие</option></select></div><div class="grid" id="grid"></div><button id="more" class="btn" hidden>Показать ещё</button><p id="empty" class="empty" hidden></p></section></main>
+<dialog id="dlg"></dialog>
+<dialog id="viewer" class="viewer"><div class="vh"><b id="vn"></b><button id="vx">✕</button></div><img id="vi" alt=""><div class="vf"><button id="vp">‹</button><button id="vnx">›</button></div></dialog>
+<script src="js/seed.js"></script><script src="js/db.js"></script><script src="js/catalog.js"></script></body></html>
